@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarsAI - AI Creative Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Mars<span>AI</span></h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tools">AI Tools</a>
+    <a href="#editor">Editor</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Create Beyond Limits with <span>MarsAI</span></h1>
+  <p>Turn your ideas into videos, voices and images.</p>
+  <a class="btn" href="#tools">Explore AI Tools</a>
+</section>
+
+<section id="tools">
+  <h2>AI Creative Studio</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Text to Video</h3>
+      <textarea id="videoPrompt" placeholder="Describe your video"></textarea>
+      <select id="style">
+        <option>Cinematic 3D</option>
+        <option>Anime</option>
+        <option>Realistic</option>
+        <option>Cartoon</option>
+      </select>
+      <button onclick="makeVideo()">Generate Video</button>
+    </div>
+
+    <div class="card">
+      <h3>Text to Voice</h3>
+      <textarea id="voiceText" placeholder="Write your text"></textarea>
+      <button onclick="makeVoice()">Generate Voice</button>
+    </div>
+
+    <div class="card">
+      <h3>Image to Video</h3>
+      <input type="file" id="image" accept="image/*">
+      <textarea id="imagePrompt" placeholder="Describe animation"></textarea>
+      <button onclick="makeImageVideo()">Animate Image</button>
+    </div>
+
+    <div class="card" id="editor">
+      <h3>AI Video Editor</h3>
+      <p>Subtitles, effects, transitions and thumbnails.</p>
+    </div>
+  </div>
+
+  <p id="status"></p>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
